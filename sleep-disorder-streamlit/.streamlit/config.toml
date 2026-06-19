@@ -1,0 +1,16 @@
+[general]
+email = "your_email@example.com"
+# You can replace "your_email@example.com" with your actual email address.
+
+[theme]
+primaryColor = "#F39C12"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F7F7"
+textColor = "#000000"
+font = "sans serif"
+
+[server]
+headless = true
+port = 8501
+enableCORS = false
+allowRunOnSave = true
